@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "parity_windows": 146,
+  "coordinates": 48,
+  "allclose_rtol": 5e-05,
+  "allclose_atol": 1.5e-05,
+  "max_abs_error": 4.035311529315688e-06,
+  "per_coordinate_max": {
+    "closure_power_bin_1": 1.7954203852810213e-09,
+    "closure_power_bin_2": 4.300205842452942e-09,
+    "closure_power_bin_3": 2.1593840574159195e-09,
+    "closure_power_bin_5": 2.9868174209954357e-09,
+    "closure_power_bin_8": 4.000545675980627e-09,
+    "closure_power_bin_11": 2.6534222358383375e-09,
+    "closure_power_bin_14": 5.733345158007164e-09,
+    "closure_mean_increment_energy": 7.453376937860412e-08,
+    "closure_peak_increment_energy": 6.539805164074153e-07,
+    "closure_peak_energy_fraction": 3.8973525093299877e-07,
+    "tilt_power_bin_1": 4.4334455318083624e-10,
+    "tilt_power_bin_2": 6.143839048080267e-10,
+    "tilt_power_bin_3": 5.867000656459807e-10,
+    "tilt_power_bin_5": 7.441783376051052e-10,
+    "tilt_power_bin_8": 6.074286959924582e-10,
+    "tilt_power_bin_11": 5.93436583483679e-10,
+    "tilt_power_bin_14": 5.39889962217991e-10,
+    "tilt_mean_increment_energy": 1.0753676334823714e-08,
+    "tilt_peak_increment_energy": 9.941319129014303e-08,
+    "tilt_peak_energy_fraction": 1.749261254763157e-06,
+    "power_shape_plateau_fraction": 1.1339683954475488e-06,
+    "power_shape_harmonic_fraction": 1.3016391496867286e-06,
+    "power_shape_variance": 2.4078974053369506e-09,
+    "power_shape_plateau_residual_variance": 1.7129149010655653e-09,
+    "late_minus_early_left_tilt": 7.438285007030365e-08,
+    "late_minus_early_right_tilt": 7.62809723442448e-08,
+    "burst_peak_time_fraction": 2.8840957178033477e-08,
+    "burst_width_seconds": 0.0,
+    "preburst_energy_ratio": 3.0702667362936253e-06,
+    "settling_energy_ratio": 4.035311529315688e-06,
+    "burst_energy_concentration": 1.0525874984956829e-06,
+    "persistent_step_energy": 1.1871751054437496e-07,
+    "respiration_closure_fraction": 1.812803553935538e-07,
+    "respiration_tilt_fraction": 1.093034340760024e-06,
+    "edge_log_magnitude_rms": 2.420099750599647e-07,
+    "edge_relative_phase_rms": 4.963596553775318e-07,
+    "edge_log_magnitude_peak_increment": 2.7736308328210613e-09,
+    "edge_relative_phase_peak_increment": 1.0487320595276017e-07,
+    "robust_tilt_mean_increment": 5.432518277587173e-08,
+    "robust_tilt_peak_increment": 5.986906880250942e-07,
+    "robust_phase_mean_increment": 7.992611472662503e-08,
+    "robust_phase_peak_increment": 6.856354302087198e-07,
+    "anchored_innovation_mean_energy": 5.549440679208928e-08,
+    "perpendicular_innovation_peak_energy": 8.980901218258452e-07,
+    "observed_log_tilt_mad": 2.4760027161896403e-07,
+    "valid_triple_fraction": 0.0,
+    "adjacent_pair_fraction": 2.4995496228363834e-08,
+    "missing_slot_fraction": 0.0
+  },
+  "two_level_explained": 1.0,
+  "harmonic_explained": 1.0,
+  "sinusoid_two_level_explained": 0.21667655853453252,
+  "constant_shape_zero": true,
+  "insufficient_shape_slots_zero": true,
+  "full_16s_history_parity": true,
+  "nuisance_max_abs_error": 3.5149660959632456e-13,
+  "reversal_windows": 32,
+  "reversal_order_free_delta": 1.6653345369377348e-16,
+  "reversal_sign_sum_error": 1.3877787807814457e-17,
+  "reversal_signed_max_change": 0.04861842102529218,
+  "erasure_crossing_increment": 0.0,
+  "respiration_0.25_Hz_fraction": 0.9988003968562817,
+  "control_0.875_Hz_fraction": 3.597555370970261e-11,
+  "three_four_replacements": [
+    0.056249999999999994,
+    10.0
+  ],
+  "bistatic_sensitivity": {
+    "tx": [
+      0.4,
+      0.7,
+      1.5
+    ],
+    "rx": [
+      4.8,
+      3.4,
+      1.1
+    ],
+    "mobile_start": [
+      2.0,
+      2.6,
+      1.2
+    ],
+    "direction": {
+      "radial": {
+        "analytic": 0.5879884120889979,
+        "central_difference": 0.5879884117199197,
+        "five_mm_path_change_m": 0.0029484207786518724
+      },
+      "tangent": {
+        "analytic": 0.0,
+        "central_difference": -1.7763568394002505e-11,
+        "five_mm_path_change_m": 8.587961835004876e-07
+      }
+    },
+    "sweep": [
+      {
+        "direction": "radial",
+        "reflector": [
+          1.6,
+          0.45,
+          1.25
+        ],
+        "closure_peak_increment": 8.22674038521287e-11,
+        "tilt_peak_increment": 7.033886384708153e-08
+      },
+      {
+        "direction": "radial",
+        "reflector": [
+          3.85,
+          2.05,
+          1.0
+        ],
+        "closure_peak_increment": 2.4364703390194544e-15,
+        "tilt_peak_increment": 3.4126554373928184e-10
+      },
+      {
+        "direction": "radial",
+        "reflector": [
+          2.7,
+          3.0,
+          1.65
+        ],
+        "closure_peak_increment": 2.1576769282127098e-13,
+        "tilt_peak_increment": 6.604660889253618e-11
+      },
+      {
+        "direction": "radial",
+        "reflector": [
+          4.2,
+          1.2,
+          0.85
+        ],
+        "closure_peak_increment": 2.1493367416360197e-12,
+        "tilt_peak_increment": 1.7592182317922851e-09
+      },
+      {
+        "direction": "tangent",
+        "reflector": [
+          1.6,
+          0.45,
+          1.25
+        ],
+        "closure_peak_increment": 2.72482183792503e-17,
+        "tilt_peak_increment": 2.3277601247340987e-14
+      },
+      {
+        "direction": "tangent",
+        "reflector": [
+          3.85,
+          2.05,
+          1.0
+        ],
+        "closure_peak_increment": 8.088443226426434e-22,
+        "tilt_peak_increment": 1.0904806408371128e-16
+      },
+      {
+        "direction": "tangent",
+        "reflector": [
+          2.7,
+          3.0,
+          1.65
+        ],
+        "closure_peak_increment": 7.153178619186291e-20,
+        "tilt_peak_increment": 9.070652784140936e-18
+      },
+      {
+        "direction": "tangent",
+        "reflector": [
+          4.2,
+          1.2,
+          0.85
+        ],
+        "closure_peak_increment": 7.103953901380702e-19,
+        "tilt_peak_increment": 5.829753509486321e-16
+      }
+    ]
+  }
+}

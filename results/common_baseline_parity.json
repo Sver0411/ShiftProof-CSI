@@ -1,0 +1,51 @@
+{
+  "experiment": "canonical persistent-avatar comparison",
+  "regimes": [
+    "source",
+    "cross_room",
+    "furniture",
+    "cross_subject",
+    "hardware",
+    "through_wall",
+    "multi_person",
+    "slow_posture"
+  ],
+  "seed_range": [
+    4100,
+    4123
+  ],
+  "methods": {
+    "raw_amplitude": {
+      "rows": 11904,
+      "truth_mismatches": 0,
+      "raw_mismatches": 0,
+      "decision_mismatches": 0,
+      "max_abs_gap_difference": 0
+    },
+    "unwrapped_phase": {
+      "rows": 11904,
+      "truth_mismatches": 0,
+      "raw_mismatches": 0,
+      "decision_mismatches": 0,
+      "max_abs_gap_difference": 0
+    },
+    "pca_linear": {
+      "rows": 11904,
+      "truth_mismatches": 0,
+      "raw_mismatches": 0,
+      "decision_mismatches": 0,
+      "max_abs_gap_difference": 0
+    },
+    "spectrogram_mlp": {
+      "rows": 11904,
+      "truth_mismatches": 0,
+      "raw_mismatches": 0,
+      "decision_mismatches": 0,
+      "max_abs_gap_difference": 0
+    }
+  },
+  "sibling_simulator_sha256": "ab2d878302b04c441f3150c4a61f8345fc92b5b76a56a66d941a3b6e164f180d",
+  "local_simulator_sha256": "66e354946f3f872c090af15bde4b0c6d6fefa27c110d177120783733cc8d6cd5",
+  "local_trial_archive_sha256": "0e03a351d25e3ad116fc0aa6a18e6956279cda83eebd08c3a5280aa00d5ffe02",
+  "sibling_trial_archive_sha256": "240ab91c7f6dbab2eb96ec7a269956a753ff4b589a355a7c1f21d136fbe6c018"
+}

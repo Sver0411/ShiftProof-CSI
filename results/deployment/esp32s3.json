@@ -1,0 +1,248 @@
+{
+  "source_sha256": {
+    "board/main/main.c": "41496470470e93ad61412fb3832781295bb4335dc717b997a15c0d715a8d46d2",
+    "board/CMakeLists.txt": "e62933251b024c729e779bd80467371fac32e793de3388809453bec1e4b0338e",
+    "board/sdkconfig.defaults": "95fcebaffbdafc7a9f51b7c428cf12373ac6d9c4918e5e7538e8f642d2fd4888",
+    "board/main/Kconfig.projbuild": "e8c23a3567afb4c6a9a46e93fb0fd6f2f4090335806deaa29414dc7d451392d2",
+    "board/main/CMakeLists.txt": "046684ad773ec3b22bea1a2ced1b5a1c29b608213e2ac76d9486fb8a4691b69f",
+    "native/final_model.h": "fc9db3be606d489204cecbe9df75f127ac91720278b2320ba854e7ffb33ce050",
+    "native/finalist_features.h": "0b442192d7be531e77be6ffc6f581025f3e7a349e2d743f93ae2fe4aa22991a5",
+    "native/finalist_features.c": "7d80b0a10770fef830995d65126c2a1d70f1da86d6e0e975ffa414171652431d",
+    "native/final_controller.h": "fc6c617a9e1ca58d2c2847fe1c9261d9f1ab8b9c0e0289d1171ec4d35af87be2",
+    "native/final_controller.c": "1cbfa44df2be7b219b3670fb9e7f94e5abf5ed8c014f8b1b806930f3de3a43c8",
+    "native/final_receiver.h": "c6ddef150adb12a0a851fd4ce0150babf6fbc35628542c8f8117aa19a7247e02",
+    "native/final_receiver.c": "9179eecbd265c2eb7b001ee60dd1e1e14578828c3237fbec2fac5cc845504980"
+  },
+  "target": "esp32s3",
+  "idf": "v5.4.4",
+  "compiler": "xtensa-esp-elf-gcc (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+  "callback_setup": "registered CSI on live unassociated STA, fixed channel, promiscuous data RX, LLTF-only",
+  "linked": true,
+  "board_execution": false,
+  "physical_latency_us": null,
+  "physical_energy_j": null,
+  "physical_stack_high_water_bytes": null,
+  "physical_packet_loss": null,
+  "original_ht20_capture": null,
+  "image_bytes": 617136,
+  "flash_images": {
+    "0x0": {
+      "file": "bootloader.bin",
+      "bytes": 20880,
+      "sha256": "b9231304e3112f7195fb5484d09a5d75951ed38a65812556df3b2729285d799a"
+    },
+    "0x10000": {
+      "file": "b_finalist_s3.bin",
+      "bytes": 617136,
+      "sha256": "598f3c98bc8503bf679484bfc33c120bf403290a2d884195a1f941268b9beca1"
+    },
+    "0x8000": {
+      "file": "partition-table.bin",
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    }
+  },
+  "map_sha256": "003447db3b2c60bd0dcbcaa7ebf31dbcc0c9c666f42a64112f0b9200cee5d516",
+  "target_elf_sections": {
+    ".rtc.text": 0,
+    ".rtc.force_fast": 0,
+    ".rtc_noinit": 0,
+    ".rtc.force_slow": 28,
+    ".rtc_reserved": 24,
+    ".iram0.vectors": 1027,
+    ".iram0.text": 79935,
+    ".dram0.dummy": 64768,
+    ".dram0.data": 19484,
+    ".dram0.bss": 18576,
+    ".flash.text": 428680,
+    ".flash_rodata_dummy": 458752,
+    ".flash.appdesc": 256,
+    ".flash.rodata": 87616,
+    ".flash.rodata_noload": 11871,
+    ".iram0.text_end": 189,
+    ".iram0.data": 0,
+    ".iram0.bss": 0,
+    ".dram0.heap_start": 0
+  },
+  "component_objects": {
+    "finalist_features": {
+      "text": 6948,
+      "literals_rodata": 1156,
+      "data_bss": 0
+    },
+    "final_controller": {
+      "text": 3317,
+      "literals_rodata": 236,
+      "data_bss": 0
+    },
+    "final_receiver": {
+      "text": 643,
+      "literals_rodata": 32,
+      "data_bss": 0
+    },
+    "main": {
+      "text": 2296,
+      "literals_rodata": 11170,
+      "data_bss": 5704
+    }
+  },
+  "component_object_text_bytes": 13204,
+  "core_object_text_bytes": 10908,
+  "runtime_target_abi_bytes": {
+    "controller_state_including_tickets": 1456,
+    "feature_state": 3068,
+    "frame_52_complex_float": 416,
+    "mailbox_including_both_packets": 376,
+    "output_48_float": 192,
+    "packet": 148
+  },
+  "receiver_bytes": 5680,
+  "model_flash_bytes": 9540,
+  "total_project_static_ram_bytes": 5704,
+  "application_stack_reservation_bytes": 5120,
+  "external_core_allocator_imports": [],
+  "core_undefined_symbols": {
+    "finalist_features": [
+      "__divsf3",
+      "atan2f",
+      "fmaxf",
+      "fminf",
+      "hypotf",
+      "logf",
+      "memcpy",
+      "memset",
+      "sqrtf"
+    ],
+    "final_controller": [
+      "__ashldi3",
+      "__divsf3",
+      "__extendsfdf2",
+      "__floatunsidf",
+      "__ltdf2",
+      "__muldf3",
+      "asinhf",
+      "fmaxf",
+      "fminf",
+      "log1pf",
+      "memset",
+      "sqrtf"
+    ],
+    "final_receiver": [
+      "__udivdi3",
+      "memcmp",
+      "memcpy",
+      "memset"
+    ]
+  },
+  "math_imports": [
+    "__ashldi3",
+    "__divsf3",
+    "__extendsfdf2",
+    "__floatunsidf",
+    "__ltdf2",
+    "__muldf3",
+    "__udivdi3",
+    "asinhf",
+    "atan2f",
+    "fmaxf",
+    "fminf",
+    "hypotf",
+    "log1pf",
+    "logf",
+    "sqrtf"
+  ],
+  "direct_math_linked_symbol_bytes": {
+    "__ashldi3": 24,
+    "__udivdi3": 596,
+    "asinhf": 302,
+    "atan2f": 17,
+    "fmaxf": 50,
+    "fminf": 50,
+    "hypotf": 64,
+    "log1pf": 624,
+    "logf": 84,
+    "sqrtf": 60
+  },
+  "math_symbols_in_rom": [
+    "__ashldi3",
+    "__divsf3",
+    "__extendsfdf2",
+    "__floatunsidf",
+    "__ltdf2",
+    "__muldf3",
+    "__udivdi3"
+  ],
+  "whole_image_math_library_text": {
+    "libm.a": 2954,
+    "libgcc.a": 98
+  },
+  "application_frame_bytes": {
+    "cosine_at": 32,
+    "median": 64,
+    "mean_at": 48,
+    "packet": 1200,
+    "bf_reset": 32,
+    "bf_push": 448,
+    "score": 80,
+    "bf_init": 32,
+    "bf_step": 544,
+    "bf_reply": 32,
+    "bf_audit": 64,
+    "bf_supported": 32,
+    "bf_mailbox_init": 32,
+    "bf_offer": 48,
+    "bf_take": 32,
+    "bf_decode": 32,
+    "request": 48,
+    "trace_worker": 32,
+    "start_epoch": 32,
+    "on_csi": 192,
+    "esp_heap_trace_alloc_hook": 32,
+    "app_main": 592
+  },
+  "all_project_frames_sum_excluding_libraries": 3680,
+  "linked_direct_application_stack_paths": {
+    "app_main": {
+      "bytes": 2304,
+      "path": [
+        "app_main",
+        "bf_push",
+        "packet",
+        "median"
+      ]
+    },
+    "on_csi": {
+      "bytes": 272,
+      "path": [
+        "on_csi",
+        "bf_offer",
+        "bf_supported"
+      ]
+    }
+  },
+  "linked_required_symbols": {
+    "app_main": 1738,
+    "bf_audit": 354,
+    "bf_decode": 83,
+    "bf_init": 173,
+    "bf_offer": 323,
+    "bf_push": 3507,
+    "bf_reply": 195,
+    "bf_reset": 22,
+    "bf_source_model": 9540,
+    "bf_step": 2179,
+    "bf_take": 101,
+    "esp_heap_trace_alloc_hook": 94,
+    "esp_wifi_set_csi_rx_cb": 30,
+    "on_csi": 247,
+    "receiver": 5680
+  },
+  "capture_enabled": false,
+  "scoped_device_heap_hook": true,
+  "source_mac": "02:00:00:00:00:01",
+  "channel": 6,
+  "query_cap": 8,
+  "sdkconfig_defaults_sha256": "95fcebaffbdafc7a9f51b7c428cf12373ac6d9c4918e5e7538e8f642d2fd4888",
+  "model_header_sha256": "fc9db3be606d489204cecbe9df75f127ac91720278b2320ba854e7ffb33ce050",
+  "scope": "Object .text before linker GC; full map includes SDK. .su frame sum excludes library/SDK/ISR paths. Runtime telemetry requires hardware."
+}

@@ -1,0 +1,15 @@
+{
+  "query_cap": 24,
+  "idf": "v5.4.4",
+  "compiler": "xtensa-esp-elf-gcc (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+  "project_static_bytes": 3600,
+  "main_task_stack_reserved_bytes": 4096,
+  "project_charged_bytes": 7696,
+  "board_execution": false,
+  "model_sha256": {
+    "champion_model.h": "31a772cde0841fc5a891444cf02773e6ebe2bac20395fa5f88b435f92ef7626a",
+    "model_core.h": "7ded1b8e8f28316ae362130599576481edc71bab30b9fe7d3e5cb01ad1714b59"
+  },
+  "recompiled_component_objects": 7,
+  "image_sha256": "9cde88054b97b86910ef7fabac023daa835b0885c599304900904f00c523768a"
+}

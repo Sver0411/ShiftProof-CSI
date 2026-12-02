@@ -1,0 +1,242 @@
+{
+  "linked": true,
+  "target": "ESP32-S3",
+  "idf": "v5.4.4",
+  "compiler": "xtensa-esp-elf-gcc (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+  "board_execution": false,
+  "physical_capture": null,
+  "physical_latency_us": null,
+  "physical_packet_loss": null,
+  "physical_energy": null,
+  "physical_stack_high_water_bytes": null,
+  "physical_system_heap_high_water_bytes": null,
+  "project_static_bytes": 3600,
+  "main_task_stack_reserved_bytes": 4096,
+  "project_charged_bytes": 7696,
+  "project_limit_bytes": 8192,
+  "receiver_bytes": 3576,
+  "model_bytes": 9700,
+  "main_object_and_core": {
+    "arithmetic": {
+      "object_sha256": "7dfbccce402aab898f0014a21e1b603911d04817193d71f2b24a4a1360451d14",
+      "identical_recompile": true,
+      "static_bytes": 0,
+      "text_bytes": 1110,
+      "imports": [
+        "__udivdi3",
+        "memcpy"
+      ]
+    },
+    "dsp": {
+      "object_sha256": "ff17e2a28521459f0f72caa8b6a4974514503af508a3e51ecceb46ffd9296b00",
+      "identical_recompile": true,
+      "static_bytes": 0,
+      "text_bytes": 6349,
+      "imports": [
+        "__lshrdi3",
+        "memcpy",
+        "memset",
+        "sp_atan2",
+        "sp_div",
+        "sp_log",
+        "sp_sqrt"
+      ]
+    },
+    "scoring": {
+      "object_sha256": "82940d18e016b3d5ff9577f623cf5fa5ee2f90ff552f3f01840af09983f5f078",
+      "identical_recompile": true,
+      "static_bytes": 0,
+      "text_bytes": 3528,
+      "imports": [
+        "__ashldi3",
+        "__fixunssfdi",
+        "memcpy",
+        "memset",
+        "sp_asinh",
+        "sp_div",
+        "sp_log1p",
+        "sp_sqrt"
+      ]
+    },
+    "policy": {
+      "object_sha256": "5b82d636634698e007482123d6e7e8344b2d206637c2ba6422945ca3eaf07496",
+      "identical_recompile": true,
+      "static_bytes": 0,
+      "text_bytes": 2128,
+      "imports": [
+        "__ashldi3",
+        "memcpy",
+        "memset",
+        "sp_best",
+        "sp_div",
+        "sp_observe"
+      ]
+    },
+    "serial": {
+      "object_sha256": "eeeb6bfba0057f703c1a2aeb734fc97e570aa5678836fdeff6656b183c6c6db3",
+      "identical_recompile": true,
+      "static_bytes": 0,
+      "text_bytes": 588,
+      "imports": [
+        "__udivdi3",
+        "memcmp"
+      ]
+    },
+    "final_receiver": {
+      "object_sha256": "1ef560e99b5ec2a29c8aa3c69b99fa6b6bc46a691aa4f88dd567ec7c28b65bb1",
+      "identical_recompile": true,
+      "static_bytes": 0,
+      "text_bytes": 643,
+      "imports": [
+        "__udivdi3",
+        "memcmp",
+        "memcpy",
+        "memset"
+      ]
+    },
+    "main": {
+      "object_sha256": "864788efd8e2fdb1644b086e9a896453cc9658f4da4e2d1c0d5a6208f934c545",
+      "identical_recompile": true,
+      "static_bytes": 3600,
+      "text_bytes": 2684,
+      "imports": [
+        "UART1",
+        "_esp_error_check_failed",
+        "bf_mailbox_init",
+        "bf_offer",
+        "bf_supported",
+        "bf_take",
+        "esp_event_loop_create_default",
+        "esp_random",
+        "esp_timer_get_time",
+        "esp_wifi_init",
+        "esp_wifi_set_bandwidth",
+        "esp_wifi_set_channel",
+        "esp_wifi_set_csi",
+        "esp_wifi_set_csi_config",
+        "esp_wifi_set_csi_rx_cb",
+        "esp_wifi_set_mode",
+        "esp_wifi_set_promiscuous",
+        "esp_wifi_set_promiscuous_filter",
+        "esp_wifi_set_ps",
+        "esp_wifi_set_storage",
+        "esp_wifi_start",
+        "g_wifi_default_wpa_crypto_funcs",
+        "g_wifi_osi_funcs",
+        "heap_caps_get_minimum_free_size",
+        "memcpy",
+        "memset",
+        "sp_audit",
+        "sp_next_epoch",
+        "sp_policy_init",
+        "sp_push",
+        "sp_reply",
+        "sp_reset",
+        "sp_serial_byte",
+        "sp_step",
+        "uart_param_config",
+        "uart_set_pin",
+        "uxTaskGetStackHighWaterMark",
+        "vPortExitCritical",
+        "vPortYield",
+        "vTaskDelay",
+        "xPortEnterCriticalTimeout",
+        "xPortInIsrContext",
+        "xTaskGetCurrentTaskHandle"
+      ]
+    }
+  },
+  "app_static_stack_frames": {
+    "sp_bits": 64,
+    "sp_float": 64,
+    "sp_abs": 32,
+    "sp_div": 32,
+    "sp_sqrt": 48,
+    "sp_log": 32,
+    "sp_log1p": 48,
+    "sp_asinh": 48,
+    "sp_atan2": 64,
+    "cosine_at": 32,
+    "median": 64,
+    "magnitude_squared": 32,
+    "mean_at": 48,
+    "edge_at": 64,
+    "closure": 48,
+    "packet": 736,
+    "sp_reset": 32,
+    "sp_push": 304,
+    "sp_legacy_init": 32,
+    "sp_logits": 96,
+    "sp_observe": 80,
+    "sp_best": 32,
+    "sp_legacy_step": 592,
+    "sp_legacy_reply": 32,
+    "sp_legacy_audit": 64,
+    "sp_policy_init": 32,
+    "sp_step": 576,
+    "sp_audit": 48,
+    "sp_reply": 32,
+    "decimal": 48,
+    "sp_serial_byte": 96,
+    "sp_next_epoch": 32,
+    "bf_supported": 32,
+    "bf_mailbox_init": 32,
+    "bf_offer": 48,
+    "bf_take": 32,
+    "bf_decode": 32,
+    "put32": 32,
+    "put64": 32,
+    "emit": 32,
+    "next_deadline": 32,
+    "hex": 32,
+    "on_csi": 192,
+    "issue": 96,
+    "next_epoch": 112,
+    "esp_heap_trace_alloc_hook": 32,
+    "app_main": 592
+  },
+  "query_cap": 0,
+  "map_sha256": "fad5b4e31c7ccc5b060d6c518ae889b4b4fe8f45286c8faab37ec5d851a151e2",
+  "images": {
+    "0x0": {
+      "file": "bootloader.bin",
+      "bytes": 20880,
+      "sha256": "b9231304e3112f7195fb5484d09a5d75951ed38a65812556df3b2729285d799a"
+    },
+    "0x10000": {
+      "file": "shiftproof_champion_s3.bin",
+      "bytes": 600848,
+      "sha256": "a0b5135bf130a55172b988f0c1a71a8f7ac58f72fbd89f3097ed5c623263e06a"
+    },
+    "0x8000": {
+      "file": "partition-table.bin",
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    }
+  },
+  "source_sha256": {
+    "board_champion/CMakeLists.txt": "f12ac01e74179b57c01d373eccb259b993c3b95c7db7cd1873551ad73c1f38b2",
+    "board_champion/main/CMakeLists.txt": "21d99c17201f89044bbbff6cd599ec536aad22fa6c3bc0081f5bd0e5915b4e9b",
+    "board_champion/main/Kconfig.projbuild": "4846cce10a3eeae2c3ac375ea681a8c179fab2ddc7b337e1e209624122a17f7a",
+    "board_champion/main/main.c": "5b33a9712226304c45b2bea3cf3689de8b2fdb8d7203c83d28839b2d7aeb0a86",
+    "board_champion/sdkconfig.defaults": "f1e4585f0a646d0ed784a8367dc87445cbbbb4502dea65b82498bee935830abe",
+    "native/champion/arithmetic.c": "b72a9270377af8afc5d1c5f5a2cbc3af01a7873a2ec1e29e705077fd95341f59",
+    "native/champion/arithmetic.h": "aaeb9046732738c0aa2876f4be8c77d3312687e4a24c96441ae37f8f50bfd928",
+    "native/champion/dsp.c": "d7cbe872debc249e472fad1c8aa3fcc293f7eb61437ffbd99293028b520630ee",
+    "native/champion/dsp.h": "0d78032177b911f8e4f7878e061bb621936680250cda82ea7f8a87d54846be14",
+    "native/champion/policy.c": "b0cc5362d2683862f9bdfa335edae9c3a23faa077a7e40c045882410e77b24d8",
+    "native/champion/policy.h": "472df0e0f05a8f804c2b4c03f56d796f80d1bb2194fdbeeb84a9130cbcce4117",
+    "native/champion/scoring.c": "dd6d97231fb3afbd8c0c0b1860d6d2b3577ca1bc46a3d040395c983a97c478d3",
+    "native/champion/scoring.h": "5c3f0c5f87d8a0e861701b07234049792d95d91fc7e1220084678fcdfb8c54cb",
+    "native/champion/serial.c": "6d28f754512225f13fd48feba6707811b9acb4cc2359dcac77c8b08868543ecd",
+    "native/champion/serial.h": "5c23b0572cedf742ff626b570bc98e9ae8dfb4b880c5d08da879e1ed03e39689",
+    "native/final_controller.h": "fc6c617a9e1ca58d2c2847fe1c9261d9f1ab8b9c0e0289d1171ec4d35af87be2",
+    "native/final_receiver.c": "9179eecbd265c2eb7b001ee60dd1e1e14578828c3237fbec2fac5cc845504980",
+    "native/final_receiver.h": "c6ddef150adb12a0a851fd4ce0150babf6fbc35628542c8f8117aa19a7247e02",
+    "native/finalist_features.h": "0b442192d7be531e77be6ffc6f581025f3e7a349e2d743f93ae2fe4aa22991a5"
+  },
+  "model_sha256": {
+    "champion_model.h": "31a772cde0841fc5a891444cf02773e6ebe2bac20395fa5f88b435f92ef7626a",
+    "model_core.h": "7ded1b8e8f28316ae362130599576481edc71bab30b9fe7d3e5cb01ad1714b59"
+  }
+}

@@ -1,0 +1,16 @@
+menu "Finalist B receiver"
+config BF_SOURCE_MAC
+    string "Source transmitter MAC"
+    default "02:00:00:00:00:01"
+config BF_CHANNEL
+    int "Primary channel"
+    range 1 14
+    default 6
+config BF_QUERY_CAP
+    int "Tickets per 64 decision windows"
+    range 0 24
+    default 8
+config BF_CAPTURE_ONE
+    bool "Print an independent raw hex record and CSI_DATA row for the first accepted slot"
+    default n
+endmenu

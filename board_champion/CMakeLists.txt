@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+set(COMPONENTS main)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(shiftproof_champion_s3)
+idf_build_set_property(COMPILE_OPTIONS "-g0" APPEND)

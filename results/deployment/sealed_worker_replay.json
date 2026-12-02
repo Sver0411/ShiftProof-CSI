@@ -1,0 +1,98 @@
+{
+  "board_execution": false,
+  "host": "macOS-15.7.7-arm64-arm-64bit",
+  "clock_hz": 4,
+  "queue_tests": [
+    "radio wrap",
+    "duplicate and stale",
+    "same-slot replacement",
+    "one future slot buffered",
+    "eviction",
+    "MAC/channel/profile filtering",
+    "10,000 erased slots and clock rebase"
+  ],
+  "sessions": [
+    {
+      "seed": 25000,
+      "arm": "cross_room",
+      "slots": 2048,
+      "packets": 2018,
+      "erasures": 30,
+      "equal_public_forced_and_controller_transitions": 64,
+      "matching_paid_replies": 7,
+      "max_absolute_feature_error": 4.21703616815261e-06,
+      "max_absolute_controller_error": 1.6987323760986328e-06,
+      "direct_production_allocator_calls": 0,
+      "source": "signed simulated receiver bytes",
+      "host_microseconds": {
+        "slot": {
+          "p50": 2.0,
+          "p95": 3.0,
+          "p99": 7.0,
+          "max": 115.0
+        },
+        "32_slots_and_decision": {
+          "p50": 72.0,
+          "p95": 82.54999999999998,
+          "p99": 140.75999999999962,
+          "max": 234.0
+        }
+      }
+    },
+    {
+      "seed": 25000,
+      "arm": "care_events",
+      "slots": 2048,
+      "packets": 2018,
+      "erasures": 30,
+      "equal_public_forced_and_controller_transitions": 64,
+      "matching_paid_replies": 8,
+      "max_absolute_feature_error": 2.6175861293775693e-06,
+      "max_absolute_controller_error": 1.5264376997947693e-06,
+      "direct_production_allocator_calls": 0,
+      "source": "signed simulated receiver bytes",
+      "host_microseconds": {
+        "slot": {
+          "p50": 2.0,
+          "p95": 3.0,
+          "p99": 7.0,
+          "max": 107.0
+        },
+        "32_slots_and_decision": {
+          "p50": 74.5,
+          "p95": 79.0,
+          "p99": 117.81999999999978,
+          "max": 172.0
+        }
+      }
+    },
+    {
+      "seed": 25000,
+      "arm": "combined",
+      "slots": 2048,
+      "packets": 1416,
+      "erasures": 632,
+      "equal_public_forced_and_controller_transitions": 64,
+      "matching_paid_replies": 6,
+      "max_absolute_feature_error": 9.216205034690006e-07,
+      "max_absolute_controller_error": 6.258487701416016e-07,
+      "direct_production_allocator_calls": 0,
+      "source": "signed simulated receiver bytes",
+      "host_microseconds": {
+        "slot": {
+          "p50": 3.0,
+          "p95": 6.0,
+          "p99": 20.529999999999973,
+          "max": 3548.0
+        },
+        "32_slots_and_decision": {
+          "p50": 89.0,
+          "p95": 232.19999999999993,
+          "p99": 1823.7799999999927,
+          "max": 3647.0
+        }
+      }
+    }
+  ],
+  "sealed_ledger_sha256": "b93bcc8aa16c505fc620f6f4d69af5a9575738be95bb7b97c64bcd140a7f27ae"
+}

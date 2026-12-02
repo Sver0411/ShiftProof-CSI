@@ -1,0 +1,162 @@
+{
+  "scope": "descriptive post-confirmation LP over the locked comparator menu",
+  "source_sha256": "e122aeeef0f59237582f2a42ef188ae61a3f1e2e38f6aeaf32d2c231b912c00f",
+  "arms": {
+    "cross_room": {
+      "candidate": [
+        1536,
+        384,
+        0,
+        545,
+        12,
+        99,
+        0,
+        0
+      ],
+      "comparators": 209,
+      "joint": {
+        "observed_cap_zero": {
+          "joint_match": false,
+          "query_wrong_far_ceilings": [
+            0,
+            12,
+            0
+          ]
+        },
+        "fixed_study_ceilings": {
+          "joint_match": true,
+          "query_wrong_far_ceilings": [
+            192.0,
+            122.88,
+            23.04
+          ],
+          "mixed_counts": [
+            1536.0,
+            384.0,
+            0.0,
+            1077.1995154069,
+            122.88000000000001,
+            320.7984619436397,
+            23.04,
+            0.0
+          ],
+          "support": {
+            "Dual-Cut Baseline (fall cut 3, activity cut 7)": 0.9670792731103504,
+            "Dual-Cut Baseline (fall cut 4, activity cut 7)": 0.021037661311561755,
+            "Frozen-Gate Baseline (cut 9)": 0.011883065578087895
+          }
+        }
+      },
+      "worst_room": {
+        "ShiftProof-CSI (cap 0)": {
+          "correct_all": 0.109375,
+          "recall": 0.0625,
+          "far": 0.0
+        },
+        "ShiftProof-CSI (cap 8)": {
+          "correct_all": 0.109375,
+          "recall": 0.0625,
+          "far": 0.0
+        },
+        "Aligned Ordered-Feature Policy (cap 0)": {
+          "correct_all": 0.109375,
+          "recall": 0.0625,
+          "far": 0.020833333333333332
+        },
+        "Aligned Ordered-Feature Policy (cap 8)": {
+          "correct_all": 0.109375,
+          "recall": 0.0625,
+          "far": 0.020833333333333332
+        },
+        "Frozen-Gate Baseline (cut 4)": {
+          "correct_all": 0.15625,
+          "recall": 0.375,
+          "far": 0.020833333333333332
+        },
+        "Source-Calibrated Frozen Gate": {
+          "correct_all": 0.21875,
+          "recall": 0.0625,
+          "far": 0.0
+        }
+      }
+    },
+    "care_events": {
+      "candidate": [
+        1536,
+        384,
+        0,
+        377,
+        61,
+        100,
+        17,
+        0
+      ],
+      "comparators": 209,
+      "joint": {
+        "observed_cap_zero": {
+          "joint_match": false,
+          "query_wrong_far_ceilings": [
+            0,
+            61,
+            17
+          ]
+        },
+        "fixed_study_ceilings": {
+          "joint_match": true,
+          "query_wrong_far_ceilings": [
+            192.0,
+            122.88,
+            23.04
+          ],
+          "mixed_counts": [
+            1536.0000000000002,
+            384.00000000000006,
+            0.0,
+            478.4867304015297,
+            122.88000000000001,
+            119.48328871892926,
+            23.04,
+            0.0
+          ],
+          "support": {
+            "Dual-Cut Baseline (fall cut 1, activity cut 7)": 0.031510516252389945,
+            "Frozen-Gate Baseline (cut 3)": 0.22382409177820264,
+            "Source-Calibrated Frozen Gate": 0.7446653919694075
+          }
+        }
+      },
+      "worst_room": {
+        "ShiftProof-CSI (cap 0)": {
+          "correct_all": 0.015625,
+          "recall": 0.0,
+          "far": 0.0625
+        },
+        "ShiftProof-CSI (cap 8)": {
+          "correct_all": 0.015625,
+          "recall": 0.0,
+          "far": 0.0625
+        },
+        "Aligned Ordered-Feature Policy (cap 0)": {
+          "correct_all": 0.046875,
+          "recall": 0.0625,
+          "far": 0.0625
+        },
+        "Aligned Ordered-Feature Policy (cap 8)": {
+          "correct_all": 0.046875,
+          "recall": 0.0625,
+          "far": 0.0625
+        },
+        "Frozen-Gate Baseline (cut 4)": {
+          "correct_all": 0.09375,
+          "recall": 0.25,
+          "far": 0.10416666666666667
+        },
+        "Source-Calibrated Frozen Gate": {
+          "correct_all": 0.078125,
+          "recall": 0.0,
+          "far": 0.0625
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "windows": 27648,
+  "sessions": 432,
+  "input_sha256": "89d6b344365d77f3940787e5c5d10c953bf62957c8380a91280dfd59f1ee71be",
+  "outputs": {
+    "arm64": {
+      "sha256": "09ac5fae23c7be032dc6e86de43c23af212194ced947074ebff8677b51e73ba1",
+      "bytes": 22579440
+    },
+    "x86_64": {
+      "sha256": "09ac5fae23c7be032dc6e86de43c23af212194ced947074ebff8677b51e73ba1",
+      "bytes": 22579440
+    }
+  },
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "execution": {
+    "arm64": "Apple Silicon",
+    "x86_64": "Rosetta 2 translation"
+  },
+  "target_executed": false
+}

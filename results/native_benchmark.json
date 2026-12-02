@@ -1,0 +1,97 @@
+{
+  "host": {
+    "os": "Darwin",
+    "release": "24.6.0",
+    "machine": "arm64",
+    "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)"
+  },
+  "compiler_flags": [
+    "-std=c11",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Werror",
+    "-fPIC",
+    "-fstack-usage"
+  ],
+  "translation_units": {
+    "shiftproof.c": {
+      "text": 14028,
+      "mutable": 0,
+      "rodata": 112
+    },
+    "esp_csi.c": {
+      "text": 2996,
+      "mutable": 0,
+      "rodata": 10
+    },
+    "firmware.c": {
+      "text": 352,
+      "mutable": 0,
+      "rodata": 0
+    }
+  },
+  "text_bytes": 17376,
+  "ram_object_data_bss_bytes": 0,
+  "compiled_rodata_bytes_excluding_model": 122,
+  "caller_owned_runtime_state_bytes": 2472,
+  "window_bytes": 760,
+  "session_bytes": 424,
+  "model_bytes": 976,
+  "decoded_packet_bytes": 280,
+  "frame_bytes": 832,
+  "writable_static_if_state_and_model_in_ram": 3448,
+  "serial_buffer_bytes": 4608,
+  "host_stack_frames_bytes": {
+    "sp_window_reset": 0,
+    "sp_push": 144,
+    "quotient_half": 0,
+    "amplitude_tilt": 48,
+    "sp_session_init": 0,
+    "sp_score": 0,
+    "sp_predict": 0,
+    "sp_observe": 80,
+    "order_stat": 0,
+    "sp_parse_csv": 560,
+    "sp_profile_supported": 0,
+    "sp_lltf_bin": 0,
+    "sp_packet_frame": 0,
+    "sp_firmware_init": 48,
+    "sp_firmware_packet": 32
+  },
+  "conservative_runtime_object_stack_bound_bytes": 912,
+  "working_bytes_including_model_serial_buffer_and_runtime_stack_bound": 8968,
+  "working_bytes_exclusions": "Wi-Fi/RTOS, allocator metadata, C/math library stack, app queue, benchmark instrumentation",
+  "heap_probe": "malloc_zone_statistics(NULL)",
+  "runtime_heap_before_bytes": 9184,
+  "runtime_heap_after_bytes": 9184,
+  "runtime_heap_delta_bytes": 0,
+  "imported_allocator_symbols": [],
+  "imported_runtime_symbols": [
+    "bzero",
+    "memcpy",
+    "sp_packet_frame",
+    "sp_profile_supported",
+    "sp_push",
+    "sp_session_init",
+    "sp_window_reset",
+    "stack_chk_fail",
+    "stack_chk_guard"
+  ],
+  "timer": "CLOCK_MONOTONIC; 101 batches of 24 nonoverlapping 32-packet windows per path",
+  "timed_windows_per_path": 2424,
+  "timing": {
+    "kernel": {
+      "median_us_per_window": 13.916667,
+      "p95_us_per_window": 20.875,
+      "median_us_per_packet_equivalent": 0.43489584375
+    },
+    "serial": {
+      "median_us_per_window": 35.541667,
+      "p95_us_per_window": 42.541667,
+      "median_us_per_packet_equivalent": 1.11067709375
+    }
+  },
+  "board_measurement": false
+}

@@ -1,0 +1,163 @@
+{
+  "seed": 648723,
+  "data": "analytic synthetic witnesses",
+  "invariance": {
+    "invariance_tolerance": 1e-12,
+    "windows": 64,
+    "packets": 2048,
+    "tested_gain_range": [
+      0.0010070289384573083,
+      984.3233960349521
+    ],
+    "held_channel_max_abs_error": 1.4654943925052066e-14,
+    "feature_max_abs_error": 9.103828801926284e-15,
+    "postclosure_dc_max_abs_error": 3.3306690738754696e-16,
+    "pure_path_three_labels_max_feature": 1.6916371362997402e-31,
+    "additive_static_rf_max_feature_change": 0.28163685203098865,
+    "same_gauge_reference_max_error": 8.881784197001252e-16,
+    "transitive_commutator_witness_max_error": 9.036560719766055e-16
+  },
+  "identifiability": {
+    "N": 32,
+    "fs_hz": 4.0,
+    "scalar_model_quadratures": [
+      0.8,
+      0.3
+    ],
+    "scalar_noise_sd": 0.18,
+    "information": [
+      {
+        "frequency_hz": 0.15,
+        "fisher_information_per_hz_squared": 33156.40281198012,
+        "cr_sd_floor_hz": 0.005491820026053567,
+        "curvature_relative_error": 1.0522094306963936e-10
+      },
+      {
+        "frequency_hz": 0.275,
+        "fisher_information_per_hz_squared": 54131.95213804997,
+        "cr_sd_floor_hz": 0.004298066745232026,
+        "curvature_relative_error": 1.7313483979819466e-11
+      },
+      {
+        "frequency_hz": 0.4,
+        "fisher_information_per_hz_squared": 61455.66525555802,
+        "cr_sd_floor_hz": 0.004033843433868015,
+        "curvature_relative_error": 4.910682971370761e-11
+      }
+    ],
+    "respiration_bank_hz": [
+      0.15,
+      0.16,
+      0.16999999999999998,
+      0.18,
+      0.19,
+      0.2,
+      0.21,
+      0.22,
+      0.22999999999999998,
+      0.24,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29000000000000004,
+      0.3,
+      0.31,
+      0.32,
+      0.32999999999999996,
+      0.33999999999999997,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4
+    ],
+    "min_resp_walk_distance": 2.4066845228162745,
+    "min_resp_fall_distance": 1.9543373005303062,
+    "walk_fall_distance": 1.9616027160105474,
+    "sufficient_feature_noise_l2_radius_strict": 0.9771686502651531,
+    "continuous_family": {
+      "grid_points": 6251,
+      "max_frequency_gap_to_grid_hz": 2e-05,
+      "x_lipschitz_per_hz": 978.8805158632846,
+      "max_resp_grid_peak": 0.5398042516346218,
+      "resp_peak_upper": 0.7628327591738212,
+      "walk_peak": 2.0980800514042324,
+      "fall_peak": 1.007176994243613,
+      "peak_gap_lower": 0.24434423506979186,
+      "sufficient_feature_noise_l2_radius_strict": 0.12217211753489593
+    }
+  },
+  "compression": {
+    "near_floor_trace_change": 2e-14,
+    "near_floor_peak_fraction_change": 1.0,
+    "omitted_spectra_collision_max_error": 1.6653345369377348e-16,
+    "omitted_spectra_tv": 1.0,
+    "kept_positive_bins": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      11,
+      14
+    ],
+    "goertzel_fft_max_abs_error": 5.551115123125783e-17,
+    "omitted_two_sided_energy": 0.03123430213777201,
+    "reconstruction_time_average_sq_error": 0.031234302137772015,
+    "omitted_fraction": 0.07957860817176203,
+    "input_max_row_perturbation": 0.006942347471745604,
+    "max_bin_power_error": 0.0002016507105331855,
+    "bin_power_bound": 0.008119067964830553,
+    "max_mean_or_peak_error": 0.003459588368081412,
+    "mean_and_peak_bound": 0.018516869084246823,
+    "peak_fraction_error": 0.0006673263364630061,
+    "peak_fraction_bound": 0.10131769664706658,
+    "omitted_tone_max_recorded_power": 1.7508413478686852e-31,
+    "omitted_tone_mean_increment": 0.6249371103109865,
+    "time_reversal_feature_error": 1.734723475976807e-18
+  },
+  "selective_risk": {
+    "audit": 24,
+    "assignments": 25,
+    "alpha_class": 0.1,
+    "alpha_shift": 0.05,
+    "leave_one_out_accepted": 14,
+    "leave_one_out_wrong_singletons": 2,
+    "leave_one_out_true_labels_excluded": 2,
+    "leave_one_out_shift": 1,
+    "observed_selective_error": 0.14285714285714285,
+    "rank_upper_bound_on_selective_error": 0.14285714285714285,
+    "tied_true_scores_excluded": 0,
+    "nominal_shift_exceedance_bound": 0.04,
+    "rare_label_witness_accepted": 2,
+    "rare_label_witness_wrong": 2,
+    "exact_class_and_shift_threshold_ties_verified": true,
+    "small_nonexchangeable_example": {
+      "permutations": 120,
+      "nominal": 0.2,
+      "miscoverage": 0.4800000000000001,
+      "mean_swap_tv": 0.27999999999999975,
+      "adjusted_bound": 0.47999999999999976
+    }
+  },
+  "margin_distortion": {
+    "model_world": 4100,
+    "windows": 64,
+    "classes": 4,
+    "sparse_dense_max_score_change": 81.29394813653983,
+    "weighted_tail_max_bound": 86.76371618690936,
+    "tail_mass_max_bound": 12412.608671257427,
+    "sparse_dense_bound_violations": 0,
+    "deployed_max_score_change": 0.021049612988006672,
+    "deployed_max_score_bound": 0.021528342245631344,
+    "deployed_score_bound_violations": 0,
+    "shift_score_bound_violations": 0,
+    "gate_certified_windows": 63,
+    "gate_certified_violations": 0,
+    "total_bound_violations": 0,
+    "rounding_tolerance": 1e-09
+  },
+  "all_checks_passed": true
+}

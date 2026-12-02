@@ -1,0 +1,30 @@
+# Which motions can a single Wi-Fi CSI link observe?
+
+## Claims and evaluation evidence
+
+| Claim | Discriminating experiment and endpoint |
+| --- | --- |
+| Receiver invariance and obstruction | Prove bounded closure/tilt invariance to packet-common gain and affine phase. Use the static-translation commutator to show the universal obstruction, then construct the isolated specular path collision under a restricted physical model. [Proofs](THEORY_AND_PROOFS.md) |
+| Physical observability | At fixed endpoints, move a reflector by equal 5 mm radial and tangent displacements. Change the static reflector position under matched masks. Measure projected direction sensitivity and smallest singular value. A second calibrated view and a coherent pilot test different remedies. Run both arms on one clock. [Synthetic sensitivity](../results/extended_care/visibility.json) · [Ordered motion figure](../assets/temporal_visibility.svg) |
+| Constrained decision quality | Lock zero-query and matched-time paid variants, the Frozen-Gate Baseline at cut 4, and the dual-cut family using source data. Compare correct service and timely fall events at the same Q, wrong-release and fall FAR ceilings. In the fresh simulation, paid prompts changed zero public decisions. [Primary results](RESULTS.md) |
+| Device costs | Link the exact model and binary32 kernel, recover the portable byte-to-decision trace including the two tree branches at room 25008/window 57, and measure the factory-configured S3 radio-active worker. The linked project charge is 7,696 B. [Resource and parity scope](DEPLOYMENT.md) |
+
+The artifact establishes the quotient and its observability limits, signed-byte implementation parity, and performance on simulated care events. A physical motion rig can test directional sensitivity. Live ESP32-S3 trials can quantify deadline, stack, and telemetry behavior. A field study with independent custody can measure alerts and verification burden over matched occupied-hour exposure.
+
+## Field measurements and endpoints
+
+1. Reserve complete rooms, participants, days and devices before outcome access. External timestamp the protocol, exact image and model, comparator family, prompt rules, data custody and adjudication plan. Supervised consenting fall-surrogate sessions, older-adult ordinary activities and natural falls belong to distinct strata.
+2. Use a synchronized motion reference and independent blinded annotators to time onset, impact, safe transfers and settling. Fit receiver and caller clocks using timestamped markers and publish residual clock error. Record alert arrival at the caller and apply one-to-one matching from onset through +8 seconds after a fixed refractory merge. Include every event through startup, gaps, reboots, pauses and terminal deadlines. Report recall, misses, p50/p95 latency among hits, and unobservable exposure by room/person/day.
+3. Divide unmatched alerts during labeled occupancy by occupied hours and report empty-room alert counts and hours separately. Count all issued prompts, including missed, pending, disputed and wrong ones. Record issue-to-broker, response, adjudication and caller-arrival times. Analyze paired effect per issued prompt and confirmation effort per occupied hour. Include floor exercises, ordinary assisted lowering, mobility aids, walking stops, furniture and multiple movers with independent person IDs.
+4. An independent-binomial event calculation requires about 97 events for a nominal worst-case ±10 pp 95% half-width. Under a homogeneous Poisson model, zero false alerts over roughly 300 occupied hours gives a one-sided 95% bound near 0.01/hour. These are planning anchors. Power the clustered room/person/day analysis and simultaneous matched comparisons using a pilot covariance estimate.
+5. Retain paired raw HT20 driver bytes, the exact CSI_DATA row, a transmitter sequence ledger and live UART loss. Sweep power, clipping, first-word invalid, burst loss, stagnant radio timestamps, epoch rollover and reply delay. Measure RAM, real stack reserve, p50/p95/p99/max deadline and energy during radio-active use. Measure the 16-second band through off-bin rates, periodic distractors and resets with a synchronized respiration belt. [Deployment protocol](DEPLOYMENT.md)
+
+## Future Physical-Board & Field Study Roadmap
+
+| Study | Protocol and primary outcomes |
+| --- | --- |
+| Directional observability on a physical board | Place the transmitter and receiver around a motorized motion rig. Vary the displacement direction and four reflector positions. Add a geometrically distinct link or a backscatter reference in separate arms. Report projected singular values, the frequency of empirical nulls under matched conditions, and event recovery at equal FAR. |
+| Transfer across orientations and placements | Synchronize location and orientation labels with order-aware and spectrum-only RF methods. Hold out trajectories, participants, days, and devices jointly. Report misses and false alerts by orientation, placement, and transfer class. |
+| Independent motion and respiration references | Use wearable posture and acceleration sensors to validate direction, onset, and settling. Add a respiration belt in quiet intervals and a nonrespiratory periodic control. Report agreement and timing error by visibility stratum. Evaluate absolute breathing-rate error on independently observable intervals. |
+| Verification burden and response delays | Randomize a zero-query policy and bounded prompting in an instrumented living space. Include verification outages and uncertain responses. Measure incremental correct service at fixed FAR, prompts per occupied hour, broker delay, incorrect responses, and unresolved prompts. |
+| Longitudinal household exposure | Follow a one-bedroom dwelling protocol with furniture relocation, empty overnight exposure, ordinary bed and chair transfers, visitors, and multiple occupants. Report alerts per occupied and empty hour, time withheld after changes, event recall, and person attribution. |

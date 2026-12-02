@@ -1,0 +1,19 @@
+menu "ShiftProof-CSI receiver"
+config SP_SOURCE_MAC
+    string "Source transmitter MAC"
+    default "02:00:00:00:00:01"
+config SP_CHANNEL
+    int "Primary channel"
+    range 1 14
+    default 6
+config SP_QUERY_CAP
+    int "Tickets per 64 decision windows"
+    range 0 24
+    default 0
+config SP_UART_TX
+    int "Dedicated UART1 TX pin"
+    default 17
+config SP_UART_RX
+    int "Dedicated UART1 RX pin"
+    default 18
+endmenu

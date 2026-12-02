@@ -1,0 +1,24 @@
+{
+  "targets": [
+    "fresh build directory 1",
+    "fresh build directory 2"
+  ],
+  "idf": "v5.4.4",
+  "compiler": "xtensa-esp-elf-gcc (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+  "identical_flash_images": {
+    "0x0": "b9231304e3112f7195fb5484d09a5d75951ed38a65812556df3b2729285d799a",
+    "0x10000": "a0b5135bf130a55172b988f0c1a71a8f7ac58f72fbd89f3097ed5c623263e06a",
+    "0x8000": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+  },
+  "identical_component_objects": {
+    "arithmetic": "7dfbccce402aab898f0014a21e1b603911d04817193d71f2b24a4a1360451d14",
+    "dsp": "ff17e2a28521459f0f72caa8b6a4974514503af508a3e51ecceb46ffd9296b00",
+    "scoring": "82940d18e016b3d5ff9577f623cf5fa5ee2f90ff552f3f01840af09983f5f078",
+    "policy": "5b82d636634698e007482123d6e7e8344b2d206637c2ba6422945ca3eaf07496",
+    "serial": "eeeb6bfba0057f703c1a2aeb734fc97e570aa5678836fdeff6656b183c6c6db3",
+    "final_receiver": "1ef560e99b5ec2a29c8aa3c69b99fa6b6bc46a691aa4f88dd567ec7c28b65bb1",
+    "main": "864788efd8e2fdb1644b086e9a896453cc9658f4da4e2d1c0d5a6208f934c545"
+  },
+  "link_map_is_path_dependent": false,
+  "running_target_parity": false
+}

@@ -1,0 +1,87 @@
+{
+  "status": "pass",
+  "passed": 18,
+  "failed": 0,
+  "full_replay": false,
+  "full_sealed_replay": false,
+  "full_extended_replay": false,
+  "checks": {
+    "theorem identities, obstructions and bounds": 9.103828801926284e-15,
+    "strict native build, parser, resource measurement and parity": {
+      "model_bytes": 976,
+      "parity_windows": 151
+    },
+    "ESP32-S3 resource accounting": {
+      "recompiled": false,
+      "working_bytes": 9592
+    },
+    "shared benchmark comparability": {
+      "recompared": false,
+      "common_decisions": 47616
+    },
+    "primary trial-level audit": {
+      "seeds": 24,
+      "regimes": 9,
+      "methods": 7,
+      "windows": 13440,
+      "predictions": 94080,
+      "audited_sessions": 45
+    },
+    "primary independent replay": "1 complete worlds matched",
+    "confirmation trial-level audit": {
+      "seeds": 24,
+      "regimes": 9,
+      "methods": 7,
+      "windows": 13440,
+      "predictions": 94080,
+      "audited_sessions": 51
+    },
+    "confirmation independent replay": "1 complete worlds matched",
+    "sealed multi-room ledgers, comparator frontier and statistics": {
+      "sessions": 468,
+      "window_decisions_checked": 29952,
+      "primary_policy_paid_tickets": 3582,
+      "seal": "b548f237aa368ccac7201aca6fe70ad66a917d5951e99c12a042daa7d6b42a49",
+      "sealed_ledger": "b93bcc8aa16c505fc620f6f4d69af5a9575738be95bb7b97c64bcd140a7f27ae",
+      "cohorts": [
+        "cross_room",
+        "care_events"
+      ]
+    },
+    "independent multi-room packet and policy replay": "first sealed room matched across all 18 arms",
+    "receiver feature, controller and signed-tone fixtures": "Feature, RF witness, delayed transition, prefix permutation, source gate and signed-tone fixture matched",
+    "linked ESP32-S3 image, map and static resource evidence": {
+      "image_bytes": 617136,
+      "model_bytes_found_in_image": 9540,
+      "worker_bytes_including_reserved_stack": 10824,
+      "physical_board": false,
+      "target_c11_objects_recompiled": []
+    },
+    "sealed byte-to-decision C11/Python replay": {
+      "sealed_decisions": 192,
+      "slots": 6144,
+      "paid_replies": 21
+    },
+    "extended study seal, continuous event clocks and matched frontiers": {
+      "rooms": 24,
+      "sessions": 192,
+      "paired_replay": "ledger recount and LP",
+      "seal": "2efe0dcf508d97bf25b3225be628a4c6e0de1bd5064957b3bc3e4e676f5818ea"
+    },
+    "compact receiver arithmetic, receipts and visibility": "all caps, epoch wrap, bounded parser, receipt freshness, subspace and signed-mask witnesses",
+    "compact ESP32-S3 linked release and repeat artifacts": {
+      "project_charged_bytes": 7696,
+      "objects": 7,
+      "byte_identical_images": 3,
+      "target_executed": false
+    },
+    "entire inherited seal through canonical C11 arithmetic": {
+      "windows": 27648,
+      "score_mismatches": 0,
+      "state_mismatches": 0,
+      "archive_decision_changes": 0,
+      "target_executed": false
+    },
+    "reports and figures": "publication terminology, Markdown links, SVG vectors and figure data hashes verified"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "driver_bytes": 128,
+  "signed_pairs_checked": 52,
+  "first_word_invalid": 1,
+  "timestamp_us": 4294867295,
+  "channel": 6,
+  "payload_sha256": "29f8f190ad0cbe8a930b757659250f72f16681522c24fff820dce9f5cc0515e6",
+  "row_sha256": "2f02cebe5cc1b86ebdf701850b7a974e59ed1bb340021ec93931dba401e62c2c"
+}

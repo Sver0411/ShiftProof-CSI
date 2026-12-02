@@ -1,0 +1,89 @@
+arm,comparison,endpoint,difference,ci_low,ci_high
+cross_room,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,forced_f1,-0.09438358582544,-0.13164999759784635,-0.056662757306031916
+cross_room,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,correct_all,-0.10416666666666667,-0.13855794270833333,-0.06640625
+cross_room,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,public_recall,0.059895833333333336,0.033854166666666664,0.09114583333333333
+cross_room,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Queries,forced_f1,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Queries,correct_all,-0.005208333333333333,-0.009765625,-0.0013020833333333333
+cross_room,Aligned Ordered-Feature Policy minus No Queries,public_recall,-0.013020833333333334,-0.03125,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Queries,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,forced_f1,-0.00666354560260124,-0.013673831790425294,0.0002742097880325802
+cross_room,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,correct_all,-0.00390625,-0.012369791666666666,0.005208333333333333
+cross_room,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,public_recall,-0.015625,-0.049479166666666664,0.020833333333333332
+cross_room,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,forced_f1,0.03857017217291397,0.008295360485430654,0.06521944739250614
+cross_room,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,correct_all,0.20182291666666666,0.17057291666666666,0.22981770833333334
+cross_room,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,public_recall,0.125,0.07552083333333333,0.17447916666666666
+cross_room,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,forced_f1,-0.03858393759887371,-0.05491115104927894,-0.022749981787503176
+cross_room,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,correct_all,0.012369791666666666,-0.00390625,0.029947916666666668
+cross_room,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,public_recall,0.0234375,-0.0026041666666666665,0.049479166666666664
+cross_room,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Robust-Triple Features,forced_f1,-0.029380527640086373,-0.05219865102293685,-0.009382978780085767
+cross_room,Aligned Ordered-Feature Policy minus No Robust-Triple Features,correct_all,0.034505208333333336,0.018229166666666668,0.051432291666666664
+cross_room,Aligned Ordered-Feature Policy minus No Robust-Triple Features,public_recall,0.041666666666666664,0.005208333333333333,0.078125
+cross_room,Aligned Ordered-Feature Policy minus No Robust-Triple Features,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus Mean Pooling,forced_f1,0.0058171691907123735,-0.003460753492868911,0.015874789194482188
+cross_room,Aligned Ordered-Feature Policy minus Mean Pooling,correct_all,0.0013020833333333333,-0.007161458333333333,0.010416666666666666
+cross_room,Aligned Ordered-Feature Policy minus Mean Pooling,public_recall,0.0078125,-0.020833333333333332,0.036458333333333336
+cross_room,Aligned Ordered-Feature Policy minus Mean Pooling,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Ordered Features,forced_f1,0.04657187101660535,0.01745897944641736,0.07680982563098507
+cross_room,Aligned Ordered-Feature Policy minus No Ordered Features,correct_all,0.13671875,0.11002604166666667,0.16341145833333334
+cross_room,Aligned Ordered-Feature Policy minus No Ordered Features,public_recall,0.203125,0.15104166666666666,0.2552083333333333
+cross_room,Aligned Ordered-Feature Policy minus No Ordered Features,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus No Breathing-Band Features,forced_f1,-0.07906065930692252,-0.10859207583294057,-0.048696385488494066
+cross_room,Aligned Ordered-Feature Policy minus No Breathing-Band Features,correct_all,-0.005859375,-0.020833333333333332,0.010416666666666666
+cross_room,Aligned Ordered-Feature Policy minus No Breathing-Band Features,public_recall,0.010416666666666666,-0.018229166666666668,0.041666666666666664
+cross_room,Aligned Ordered-Feature Policy minus No Breathing-Band Features,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus Clean-Only Training,forced_f1,-0.0022678691731010856,-0.00969102090601308,0.003752592280123659
+cross_room,Aligned Ordered-Feature Policy minus Clean-Only Training,correct_all,-0.026692708333333332,-0.041015625,-0.012369791666666666
+cross_room,Aligned Ordered-Feature Policy minus Clean-Only Training,public_recall,-0.010416666666666666,-0.033854166666666664,0.010416666666666666
+cross_room,Aligned Ordered-Feature Policy minus Clean-Only Training,fall_far,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus Two-Block Alignment,forced_f1,-0.0013425465796735637,-0.0034921501380792974,0.00010414244749283134
+cross_room,Aligned Ordered-Feature Policy minus Two-Block Alignment,correct_all,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus Two-Block Alignment,public_recall,0.0,0.0,0.0
+cross_room,Aligned Ordered-Feature Policy minus Two-Block Alignment,fall_far,0.0,0.0,0.0
+care_events,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,forced_f1,-0.06883045754677362,-0.096916278563516,-0.04379728434888442
+care_events,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,correct_all,-0.033203125,-0.060546875,-0.0078125
+care_events,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,public_recall,0.0625,0.036458333333333336,0.09375
+care_events,Aligned Ordered-Feature Policy minus Alignment-Disabled Ablation,fall_far,0.005208333333333333,0.0017361111111111108,0.00954861111111111
+care_events,Aligned Ordered-Feature Policy minus No Queries,forced_f1,-0.0024299740065433645,-0.007239603534024433,0.0
+care_events,Aligned Ordered-Feature Policy minus No Queries,correct_all,-0.00390625,-0.006510416666666667,-0.0013020833333333333
+care_events,Aligned Ordered-Feature Policy minus No Queries,public_recall,-0.010416666666666666,-0.0234375,0.0
+care_events,Aligned Ordered-Feature Policy minus No Queries,fall_far,-0.0008680555555555556,-0.0026041666666666665,0.0
+care_events,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,forced_f1,-0.017248579011447402,-0.024942007638946932,-0.009163147343403321
+care_events,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,correct_all,-0.00390625,-0.015625,0.008349609375000028
+care_events,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,public_recall,-0.013020833333333334,-0.057291666666666664,0.033854166666666664
+care_events,Aligned Ordered-Feature Policy minus Four-Class Margin for Falls,fall_far,0.001736111111111111,-0.005208333333333333,0.0078125
+care_events,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,forced_f1,0.011256772628900576,-0.014132153735825733,0.04087953288541652
+care_events,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,correct_all,0.14713541666666666,0.11653645833333333,0.17708333333333334
+care_events,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,public_recall,0.1171875,0.059895833333333336,0.17708333333333334
+care_events,Aligned Ordered-Feature Policy minus TT-BCC Feature Ablation,fall_far,-0.005208333333333333,-0.014756944444444446,0.004340277777777778
+care_events,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,forced_f1,-0.03690180260011469,-0.053462084600592,-0.021250822517566777
+care_events,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,correct_all,0.009765625,-0.004557291666666667,0.024088541666666668
+care_events,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,public_recall,0.028645833333333332,0.0,0.057291666666666664
+care_events,Aligned Ordered-Feature Policy minus No Adjacent-Edge Features,fall_far,0.0008680555555555559,-0.004340277777777777,0.006076388888888889
+care_events,Aligned Ordered-Feature Policy minus No Robust-Triple Features,forced_f1,-0.027169536634247805,-0.04278885319513225,-0.012878214637918377
+care_events,Aligned Ordered-Feature Policy minus No Robust-Triple Features,correct_all,0.025390625,0.006510416666666667,0.044921875
+care_events,Aligned Ordered-Feature Policy minus No Robust-Triple Features,public_recall,0.041666666666666664,0.0026041666666666665,0.08072916666666667
+care_events,Aligned Ordered-Feature Policy minus No Robust-Triple Features,fall_far,0.005208333333333333,-0.0008680555555555554,0.011284722222222222
+care_events,Aligned Ordered-Feature Policy minus Mean Pooling,forced_f1,-0.002338753916165242,-0.01430412790206532,0.009291517633898615
+care_events,Aligned Ordered-Feature Policy minus Mean Pooling,correct_all,0.008463541666666666,0.0013020833333333333,0.015625
+care_events,Aligned Ordered-Feature Policy minus Mean Pooling,public_recall,0.046875,0.026041666666666668,0.0703125
+care_events,Aligned Ordered-Feature Policy minus Mean Pooling,fall_far,-0.0017361111111111108,-0.006944444444444445,0.0034722222222222225
+care_events,Aligned Ordered-Feature Policy minus No Ordered Features,forced_f1,0.021435205436035897,-0.00023913542552370277,0.042915650368172756
+care_events,Aligned Ordered-Feature Policy minus No Ordered Features,correct_all,0.11067708333333333,0.08333333333333333,0.13932291666666666
+care_events,Aligned Ordered-Feature Policy minus No Ordered Features,public_recall,0.19270833333333334,0.140625,0.24739583333333334
+care_events,Aligned Ordered-Feature Policy minus No Ordered Features,fall_far,0.0008680555555555559,-0.00954861111111111,0.011284722222222222
+care_events,Aligned Ordered-Feature Policy minus No Breathing-Band Features,forced_f1,-0.06224851362719928,-0.08543607650464827,-0.04050246375482129
+care_events,Aligned Ordered-Feature Policy minus No Breathing-Band Features,correct_all,-0.00390625,-0.016276041666666668,0.009114583333333334
+care_events,Aligned Ordered-Feature Policy minus No Breathing-Band Features,public_recall,0.010416666666666666,-0.018229166666666668,0.041666666666666664
+care_events,Aligned Ordered-Feature Policy minus No Breathing-Band Features,fall_far,0.004340277777777777,0.0,0.00954861111111111
+care_events,Aligned Ordered-Feature Policy minus Clean-Only Training,forced_f1,0.00020556108963940464,-0.005571656167451764,0.0059177184993519805
+care_events,Aligned Ordered-Feature Policy minus Clean-Only Training,correct_all,-0.011067708333333334,-0.021484375,0.0
+care_events,Aligned Ordered-Feature Policy minus Clean-Only Training,public_recall,0.028645833333333332,0.0078125,0.0546875
+care_events,Aligned Ordered-Feature Policy minus Clean-Only Training,fall_far,0.005208333333333333,-2.6382252863813876e-19,0.010416666666666666
+care_events,Aligned Ordered-Feature Policy minus Two-Block Alignment,forced_f1,0.0,0.0,0.0
+care_events,Aligned Ordered-Feature Policy minus Two-Block Alignment,correct_all,0.0,0.0,0.0
+care_events,Aligned Ordered-Feature Policy minus Two-Block Alignment,public_recall,0.0,0.0,0.0
+care_events,Aligned Ordered-Feature Policy minus Two-Block Alignment,fall_far,0.0,0.0,0.0

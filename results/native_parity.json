@@ -1,0 +1,39 @@
+{
+  "windows": 151,
+  "features_per_window": 20,
+  "scalar_features": 3020,
+  "max_abs_feature_error": 8.18789480661053e-15,
+  "max_abs_score_error": 1.1641532182693481e-09,
+  "equal_public_decisions": 151,
+  "equal_prediction_set_masks": 151,
+  "edge_cases": [
+    "all missing",
+    "leading/mid-window missing halves",
+    "1e\u00b1100 amplitude",
+    "cadence gaps, duplicate, wrap",
+    "link filter",
+    "nonfinite frame",
+    "threshold ties",
+    "empty and multiple prediction sets"
+  ],
+  "session_parity": {
+    "no_trigger": {
+      "labels": 0,
+      "scored_windows": 56
+    },
+    "known_audit": {
+      "labels": 24,
+      "scored_windows": 32
+    },
+    "unknown_audit": {
+      "labels": 24,
+      "scored_windows": 32
+    }
+  },
+  "parser": {
+    "official_row": "decoded 128 values; PHY excluded (40 MHz / secondary channel)",
+    "official_source": "https://github.com/espressif/esp-csi/blob/master/examples/get-started/README.md#csi-data-format",
+    "signed_tone_mappings_compared": 104,
+    "malformed_rows_rejected": 7
+  }
+}
