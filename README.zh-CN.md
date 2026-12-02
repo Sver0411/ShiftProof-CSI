@@ -159,6 +159,11 @@ python3 scripts/shiftproof.py figures
 python3 scripts/shiftproof.py build-esp32s3 \
   --work /tmp/shiftproof-esp32s3 \
   --out /tmp/shiftproof-s3-evidence
+
+# 5. 可选：启动双板 ESP32-S3 实时双语 Web 监控台（默认英文，支持 EN/中文 切换）与房间校准向导
+python3 demo/build_and_flash.py demo/tx_beacon --port /dev/cu.usbmodem1101
+python3 demo/build_and_flash.py demo/rx_shiftproof_usb --port /dev/cu.usbmodem101
+python3 demo/web_dashboard.py --port /dev/cu.usbmodem101 --http-port 8766
 ```
 
 ---
@@ -168,6 +173,7 @@ python3 scripts/shiftproof.py build-esp32s3 \
 | 目录 / 路径 | 说明 |
 |---|---|
 | `native/` | 零堆分配规范 ISO C11 接收机、流式特征提取、UART1 协议编解码与 ESP32-S3 固件组件（[native/README.md](native/README.md)） |
+| `demo/` | 双板 ESP32-S3 交互式实机演示（`tx_beacon/` + `rx_shiftproof_usb/`）与零依赖中英双语（`EN / 中文`）实时 Web 监控台及房间专属校准向导（[demo/README.md](demo/README.md)） |
 | `scripts/` | 统一命令行工具（[shiftproof.py](scripts/shiftproof.py)）、18 项总审计脚本（[audit_all.py](scripts/audit_all.py)）、射频参考实现与矢量 SVG 生成器 |
 | `experiments/` | 物理建模的 52 子载波 HT20 CSI 仿真器与锁定因果对比基线（[experiments/incumbents/README.md](experiments/incumbents/README.md)） |
 | `docs/` | 完整技术文档：[RESULTS.md](docs/RESULTS.md)、[THEORY_AND_PROOFS.md](docs/THEORY_AND_PROOFS.md)、[FEATURE_THEORY.md](docs/FEATURE_THEORY.md)、[DEPLOYMENT.md](docs/DEPLOYMENT.md) 与 [PAPER_BLUEPRINT.md](docs/PAPER_BLUEPRINT.md) |

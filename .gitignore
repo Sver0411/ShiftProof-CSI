@@ -1,3 +1,11 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+demo/**/build/
+demo/**/sdkconfig
+demo/**/sdkconfig.old
+demo/room_profile.json
+demo/room_calibration_data.json
+demo/room_model_export.h
+demo/saved_profiles/
+demo/recordings/

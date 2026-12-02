@@ -159,6 +159,11 @@ python3 scripts/shiftproof.py figures
 python3 scripts/shiftproof.py build-esp32s3 \
   --work /tmp/shiftproof-esp32s3 \
   --out /tmp/shiftproof-s3-evidence
+
+# 5. Optional: Live two-board ESP32-S3 bilingual web dashboard (EN/中文, English default) & guided room calibration
+python3 demo/build_and_flash.py demo/tx_beacon --port /dev/cu.usbmodem1101
+python3 demo/build_and_flash.py demo/rx_shiftproof_usb --port /dev/cu.usbmodem101
+python3 demo/web_dashboard.py --port /dev/cu.usbmodem101 --http-port 8766
 ```
 
 ---
@@ -168,6 +173,7 @@ python3 scripts/shiftproof.py build-esp32s3 \
 | Path | Description |
 |---|---|
 | `native/` | Zero-allocation canonical ISO C11 receiver, streaming feature extractor, UART1 protocol codec, and ESP32-S3 firmware components ([native/README.md](native/README.md)) |
+| `demo/` | Interactive two-board ESP32-S3 hardware demo (`tx_beacon/` + `rx_shiftproof_usb/`) and zero-dependency bilingual (`EN / 中文`) live web dashboard with guided room calibration ([demo/README.md](demo/README.md)) |
 | `scripts/` | Unified CLI ([shiftproof.py](scripts/shiftproof.py)), 18-check auditor ([audit_all.py](scripts/audit_all.py)), RF reference & theorem verifiers, and vector SVG generators |
 | `experiments/` | Physics-based 52-tone HT20 CSI simulator and locked causal comparator baselines ([experiments/incumbents/README.md](experiments/incumbents/README.md)) |
 | `docs/` | Complete technical record: [RESULTS.md](docs/RESULTS.md), [THEORY_AND_PROOFS.md](docs/THEORY_AND_PROOFS.md), [FEATURE_THEORY.md](docs/FEATURE_THEORY.md), [DEPLOYMENT.md](docs/DEPLOYMENT.md), and [PAPER_BLUEPRINT.md](docs/PAPER_BLUEPRINT.md) |
