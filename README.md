@@ -8,8 +8,8 @@
 [![ESP32-S3 RAM](https://img.shields.io/badge/ESP32--S3%20RAM-7%2C696%20B%20(%3C8%20KiB)%20%C2%B7%200%20B%20Heap-6c3483?style=flat-square)](#canonical-c11-and-esp32-s3-firmware-evidence)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
 
-> **Physics-Invariant Single-Link Wi-Fi CSI Phase Sanitization, Fundamental Observability Limits, and Zero-Allocation ISO C11 Inference for Commodity 20 MHz ESP32-S3 Sensing**  
-> Proves exact algebraic cancellation of packetwise AGC/RPO/CFO/SFO nuisance (`9.10 × 10⁻¹⁵`), establishes a sharp single-link static-multipath impossibility obstruction, introduces time-ordered RF motion features (`+19.3 to +20.3 pp` fall recall over unordered spectra), and compiles into a **7,696 B RAM**, byte-reproducible **ESP-IDF v5.4.4** ESP32-S3 firmware image.
+> **Camera-Free Indoor Activity & Fall Sensing Using Ordinary 20 MHz Wi-Fi on ESP32-S3**  
+> Cancels per-packet Wi-Fi chip gain and phase jitter to machine precision (`9.10 × 10⁻¹⁵`), proves the physical limits of single-link sensing in new rooms, separates falls from reversed motion (`+19.3 to +20.3 pp` fall recall), compiles into a **7,696 B RAM** byte-reproducible ESP32-S3 C11 firmware, and includes a **live two-board bilingual web dashboard & 2-minute room calibrator** ([demo/](demo/README.md)).
 
 [Headline Results](#headline-results-at-a-glance) · [Architecture](#system-architecture) · [Visual Highlights](#visual-highlights) · [Sealed Evaluation](#sealed-multi-room-evaluation) · [C11 & ESP32-S3 Evidence](#canonical-c11-and-esp32-s3-firmware-evidence) · [Reproduce](#quick-start-and-reproduction) · [Repository Layout](#repository-layout)
 
@@ -32,11 +32,11 @@ Verified across **24-room sealed multi-room cohorts** (`1,536` windows / `384` f
 
 ## Why Single-Link Wi-Fi CSI Fails Across Rooms
 
-Commodity 20 MHz 52-tone Wi-Fi CSI (`esp-csi` HT20/LLTF) faces three coupled physical and systems barriers when deployed in unseen rooms:
+Ordinary 20 MHz Wi-Fi waves bounce off walls, furniture, and your body—carrying enough detail across 52 subcarriers (`esp-csi` HT20/LLTF) to sense walking, falls, and even millimeter-scale breathing. Yet deploying it in a new room breaks down for three real-world reasons:
 
-1. **Packetwise RF corruption:** Every packet arrives multiplied by unknown AGC gain $g_n$, random phase offset (RPO/CFO) $\theta_n$, and linear subcarrier phase slope (SFO/timing) $\beta_n$. Raw amplitudes and unwrapped phases degrade sharply across devices and days.
-2. **Static multipath entanglement (Theorem 1b):** Because static room reflections $S_k$ add to moving paths $D_{nk}$ *before* multiplicative RF corruption, arbitrary room geometry alters how much motion survives sanitization—creating blind geometries (tangent trajectories, specular-only paths) that no single-link feature can magically erase.
-3. **Time-reversal symmetry & edge memory limits:** Standard DFT power spectra are blind to time order (a fall and its time-reversed rise have identical Fourier power), while naive float64/Python prototypes diverge across compilers and exceed microcontroller RAM budgets.
+1. **Chip jitter acts like a shaky, flickering camera:** Every packet is randomly scaled by automatic gain control (AGC $g_n$), rotated by unsynchronized clock phase (RPO/CFO $\theta_n$), and tilted in frequency (SFO $\beta_n$). Raw amplitudes and phases collapse across devices and days.
+2. **Room walls mix into the signal before cleanup (Theorem 1b):** Static reflections $S_k$ add to human motion $D_{nk}$ *before* chip distortion—so changing furniture or walking along blind tangent angles can change signal strength by orders of magnitude, a physical limit no single-link trick can erase.
+3. **Standard frequency spectra cannot tell time order—and MCUs have tiny RAM:** A fall and its time-reversed replay have identical Fourier power, while Python/float64 models diverge across compilers and blow past microcontroller memory budgets.
 
 ---
 
@@ -52,12 +52,12 @@ flowchart LR
     C -.->|"Source Subspace Residual &<br/>Quality/MAD Monitor"| E
 ```
 
-ShiftProof-CSI combines four rigorously audited components:
+ShiftProof-CSI addresses these barriers end-to-end:
 
-1. **Exact Nuisance-Cancelling Quotient & Disjoint Robust Pooling:** Computes bounded complex triple closures $q = 2a\overline{b}/(|a|^2+|b|^2)$ ($a = H_{k-8}H_{k+8}$, $b = H_k^2$), half-band power tilts, adjacent-edge phase shapes, and clipped medians over tone-disjoint triples—cancelling arbitrary packetwise $g_n e^{i(\theta_n + k\beta_n)}$ exactly ([Proofs & witnesses](docs/THEORY_AND_PROOFS.md)).
-2. **48-Coordinate Time-Ordered Motion Representation:** Augments retained Goertzel spectral powers with burst onset/duration/settling asymmetry, two-plateau step vs. harmonic fits, signed early-to-late tilt displacement, and a 16-second breathing-band branch—breaking time-reversal blindness ([Feature theory](docs/FEATURE_THEORY.md)).
-3. **Frozen Zero-Query Selective Release Policy:** Pairs a dedicated fall cut with source-calibrated class-local routine correctness readouts and quality/clutter screens. Because sealed experiments confirmed paid active queries (cap 8) added **0** incremental releases or fall hits (`4,096` room-paired bootstrap draws), the shipped default spends **zero queries** ([Full results](docs/RESULTS.md)).
-4. **Streaming Canonical ISO C11 & ESP32-S3 Firmware:** Keeps only two tagged packet slots (`N` and `N+1`), streams sufficient statistics without a resident 52-complex-float frame buffer, fits in **7,696 B** charged RAM, and reproduces every flash image byte-for-byte ([Deployment spec](docs/DEPLOYMENT.md)).
+1. **Mathematical "Optical Stabilization" (`9.10e-15` Error):** Forms bounded symmetric subcarrier triple ratios $q = 2a\overline{b}/(|a|^2+|b|^2)$ ($a = H_{k-8}H_{k+8}$, $b = H_k^2$), half-band power tilts, and tone-disjoint robust medians—cancelling arbitrary per-packet gain, phase offset, and slope algebraically without pilots ([Proofs & witnesses](docs/THEORY_AND_PROOFS.md)).
+2. **Telling a Fall Apart from Standing Up (48 Time-Ordered Features):** Pairs compact spectral powers with burst onset/settling asymmetry, two-plateau posture-step fits, signed early-to-late tilt shifts, and a 16-second breathing-band branch ([Feature theory](docs/FEATURE_THEORY.md)).
+3. **Abstain Instead of Crying Wolf (Default Zero-Query Gate):** Releases a label only when calibrated class-local confidence and signal quality pass; when unsure, it safely withholds rather than spamming false fall alerts. Sealed tests showed paid queries (cap 8) added `0` extra hits, so the default spends **zero queries** ([Full results](docs/RESULTS.md)).
+4. **Fits Inside `7,696 B` RAM & Live ESP32-S3 Web Demo:** Streams statistics across just two packet slots in bit-exact ISO C11 with **0 B project heap** ([Deployment spec](docs/DEPLOYMENT.md)), plus a plug-and-play two-board bilingual web dashboard with 2-minute room calibration ([demo/README.md](demo/README.md)).
 
 ---
 
